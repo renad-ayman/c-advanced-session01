@@ -1,0 +1,17 @@
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.exe
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.deps.json
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.runtimeconfig.json
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.runtimeconfig.dev.json
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.dll
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\bin\Debug\net8.0\C# Advanced 1st Assignment.pdb
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.AssemblyInfo.cs
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.sourcelink.json
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.dll
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\refint\C# Advanced 1st Assignment.dll
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.pdb
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advanced 1st Assignment.genruntimeconfig.cache
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\ref\C# Advanced 1st Assignment.dll
+C:\Users\dell\source\repos\C# Advanced 1st Assignment\C# Advanced 1st Assignment\obj\Debug\net8.0\C# Advan.98054A80.Up2Date
